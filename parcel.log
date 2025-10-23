@@ -1,0 +1,12 @@
+
+> tictactoe-colyseus@1.0.0 start
+> npm run build && npm start --prefix ./server
+
+
+> tictactoe-colyseus@1.0.0 build
+> npm run build --prefix ./javascript-pixi
+
+
+> tictactoe-frontend@1.0.0 build
+> parcel build src/index.html && npm run copy-assets
+
